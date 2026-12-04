@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Premium tissue paper products from VAM Enterprises in Hyderabad.">
+  <meta name="theme-color" content="#241510">
+  <title>VAM Enterprises | Excellence in Every Sheet</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a class="logo" href="#home"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/v1796274366/tissue-box-3d-icon-png-download-12922947_ppzjau.png" alt="" class="tissue-icon">VAM Enterprises</a>
+    <ul>
+      <li><a href="#home">Home</a></li><li><a href="#about">About</a></li>
+      <li><a href="#products">Products</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <h1>Excellence in Every Sheet</h1>
+        <p>Delivering premium quality tissue products with unmatched softness, strength and sustainability.</p>
+        <a href="#contact" class="btn">Get a Quote</a>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About VAM Enterprises</h2>
+      <p>We manufacture premium tissue paper products designed for businesses, hospitals, hotels, restaurants and retail stores. Our commitment is quality, hygiene and customer satisfaction.</p>
+    </section>
+
+    <section id="products">
+      <h2>Our Products</h2>
+      <div class="products">
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/t_sati/v1796207240/360_F_358124794_SUNfSoPUl3PxT7wGzmr7gLtZrAKspcL8_emx5y6.jpg" alt="Paper napkins" loading="lazy"><h3>Paper Napkins</h3></article>
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/t_sati/v1796207700/E7_BA_B8_E5_B7_BE_E7_9B_92_oiawv3.jpg" alt="Hand roll towels" loading="lazy"><h3>Hand Roll Towels</h3></article>
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/t_sati/v1796208429/billing-paper-roll-500x500_cvlj2e.jpg" alt="Thermal billing rolls" loading="lazy"><h3>Thermal Billing Rolls</h3></article>
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/t_sati/v1796208682/c1d75d633a04a4ca_cjsdjw.png" alt="Kitchen rolls" loading="lazy"><h3>Kitchen Rolls</h3></article>
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/v1796208787/img_0882_mscmlf.webp" alt="Toilet rolls" loading="lazy"><h3>Toilet Rolls</h3></article>
+        <article class="card"><img src="https://res.cloudinary.com/dlcwxjizw/image/upload/v1796209030/74df9404da914907a76a749292cc7335_de2mqo.jpg" alt="Bed rolls" loading="lazy"><h3>Bed Rolls</h3></article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Us</h2>
+      <form id="inquiry-form">
+        <label class="sr-only" for="full-name">Full name</label>
+        <input id="full-name" name="name" type="text" placeholder="Full Name" autocomplete="name" required>
+        <label class="sr-only" for="email">Email address</label>
+        <input id="email" name="email" type="email" placeholder="Email Address" autocomplete="email" required>
+        <label class="sr-only" for="phone">Phone number</label>
+        <input id="phone" name="phone" type="tel" placeholder="Phone Number" autocomplete="tel" required>
+        <label class="sr-only" for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Message" required></textarea>
+        <button type="submit">Send Inquiry</button>
+        <p class="form-note" aria-live="polite">Submitting opens your email app with the inquiry ready to send.</p>
+      </form>
+      <div class="contact-info">
+        <p><span aria-hidden="true">&#9993;</span> <a href="mailto:vamenterprisesind@gmail.com">vamenterprisesind@gmail.com</a></p>
+        <p><span aria-hidden="true">&#9742;</span> <a href="tel:+918978083086">+91 8978083086</a></p>
+        <p><span aria-hidden="true">&#9906;</span> Hyderabad, Telangana - 501510</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>&copy; <span id="year">2026</span> VAM Enterprises. All Rights Reserved.</footer>
+  <script>
+    document.getElementById('inquiry-form').addEventListener('submit', (event) => {
+      event.preventDefault();
+      const fields = new FormData(event.currentTarget);
+      const subject = encodeURIComponent(`Website inquiry from ${fields.get('name')}`);
+      const body = encodeURIComponent(`Name: ${fields.get('name')}\nEmail: ${fields.get('email')}\nPhone: ${fields.get('phone')}\n\n${fields.get('message')}`);
+      window.location.href = `mailto:vamenterprisesind@gmail.com?subject=${subject}&body=${body}`;
+    });
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
